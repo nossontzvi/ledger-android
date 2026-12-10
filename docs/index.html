@@ -196,25 +196,13 @@
       gap: 3.5rem;
     }
 
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.35rem 0.8rem;
-      border-radius: 999px;
-      font-size: 0.82rem;
+    .eyebrow {
+      font-size: 0.78rem;
       font-weight: 600;
-      color: var(--emerald);
-      background: var(--emerald-bg);
-      border: 1px solid color-mix(in srgb, var(--emerald) 28%, transparent);
-      margin-bottom: 1.25rem;
-    }
-
-    .pill-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--emerald);
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin: 0 0 0.9rem;
     }
 
     h1 {
@@ -547,10 +535,7 @@
     <div class="container">
       <div class="hero">
         <div>
-          <div class="pill">
-            <span class="pill-dot" aria-hidden="true"></span>
-            Zero INTERNET permission · 100% offline Android
-          </div>
+          <p class="eyebrow">Android 12+ · Offline by design</p>
           <h1>Log intake in 1&nbsp;second. Analyze it with your own&nbsp;AI.</h1>
           <p class="lead">
             A calm, 3.15&nbsp;MB Android tracker for caffeine, supplements, and meds. Log straight from a notification overlay without opening the app—then export clean CSV straight into Gemini, ChatGPT, or Claude alongside your sleep data.
@@ -694,7 +679,7 @@
 
     <section id="privacy">
       <div class="container">
-        <h2>Provably offline—not just a promise</h2>
+        <h2>Offline by design</h2>
         <p class="section-sub">
           Ledger intentionally omits <code>android.permission.INTERNET</code> from its manifest. Android's OS enforces that your logs stay on your phone unless you explicitly export or share a file.
         </p>
