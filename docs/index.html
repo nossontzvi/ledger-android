@@ -16,6 +16,7 @@
       --border-light: rgba(15, 23, 42, 0.10);
       --ink-light: #0f172a;
       --ink-muted-light: #475569;
+      --eyebrow-light: #334155;
       --accent-light: #0f172a;
       --accent-ink-light: #ffffff;
       --emerald-light: #059669;
@@ -30,6 +31,7 @@
       --border-dark: rgba(255, 255, 255, 0.08);
       --ink-dark: #f3f5f8;
       --ink-muted-dark: #94a0b2;
+      --eyebrow-dark: #cfd8e3;
       --accent-dark: #f3f5f8;
       --accent-ink-dark: #090a0d;
       --emerald-dark: #34d399;
@@ -44,6 +46,7 @@
       --border: var(--border-dark);
       --ink: var(--ink-dark);
       --ink-muted: var(--ink-muted-dark);
+      --eyebrow: var(--eyebrow-dark);
       --accent: var(--accent-dark);
       --accent-ink: var(--accent-ink-dark);
       --emerald: var(--emerald-dark);
@@ -63,6 +66,7 @@
         --border: var(--border-light);
         --ink: var(--ink-light);
         --ink-muted: var(--ink-muted-light);
+        --eyebrow: var(--eyebrow-light);
         --accent: var(--accent-light);
         --accent-ink: var(--accent-ink-light);
         --emerald: var(--emerald-light);
@@ -80,6 +84,7 @@
         --border: light-dark(var(--border-light), var(--border-dark));
         --ink: light-dark(var(--ink-light), var(--ink-dark));
         --ink-muted: light-dark(var(--ink-muted-light), var(--ink-muted-dark));
+        --eyebrow: light-dark(var(--eyebrow-light), var(--eyebrow-dark));
         --accent: light-dark(var(--accent-light), var(--accent-dark));
         --accent-ink: light-dark(var(--accent-ink-light), var(--accent-ink-dark));
         --emerald: light-dark(var(--emerald-light), var(--emerald-dark));
@@ -197,12 +202,12 @@
     }
 
     .eyebrow {
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.09em;
+      font-size: 0.82rem;
+      font-weight: 650;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: var(--ink-muted);
-      margin: 0 0 0.9rem;
+      color: var(--eyebrow);
+      margin: 0 0 0.95rem;
     }
 
     h1 {
@@ -535,10 +540,10 @@
     <div class="container">
       <div class="hero">
         <div>
-          <p class="eyebrow">Android 12+ · Offline by design</p>
+          <p class="eyebrow">100% offline · Android 12+ · Zero internet permission</p>
           <h1>Log intake in 1&nbsp;second. Analyze it with your own&nbsp;AI.</h1>
           <p class="lead">
-            A calm, 3.15&nbsp;MB Android tracker for caffeine, supplements, and meds. Log straight from a notification overlay without opening the app—then export clean CSV straight into Gemini, ChatGPT, or Claude alongside your sleep data.
+            A calm, 3.15&nbsp;MB offline Android tracker for caffeine, supplements, and meds. Log straight from a notification overlay without opening the app—then export clean CSV straight into Gemini, ChatGPT, or Claude alongside your sleep data.
           </p>
           <div class="cta-row">
             <a class="btn btn-primary" href="Ledger-v1.0.0.apk" download>
